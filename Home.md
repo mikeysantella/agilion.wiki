@@ -1,4 +1,4 @@
-Welcome to the Envincior wiki!
+Welcome to the [Envincior](https://deelam.github.io/envincior/) wiki!
 
 * Online documentation: Google Slides and Docs
  * Enables team to understand software for diagnosing problems.
